@@ -1,0 +1,29 @@
+{
+  "format": "woodpack-catalog",
+  "version": 1,
+  "name": "Outdoorkarten",
+  "publisher": "Woodpack",
+  "packs": [
+    {
+      "id": "outdoor-mecklenburg-vorpommern",
+      "title": "Outdoorkarte Mecklenburg-Vorpommern",
+      "description": "Wald, Forst- und Wanderwege, Höhenlinien alle 10 m, Orte, Gewässer, Schutzhütten, Hochsitze, Parkplätze, Trinkwasser und Rettungspunkte. Auch als Hintergrund in anderen Karten nutzbar.",
+      "region": "Mecklenburg-Vorpommern",
+      "type": "basemap",
+      "version": "2026.12.13.1",
+      "date": "2026-12-13",
+      "size_bytes": 134307515,
+      "sha256": "971d7eefad28e0b3e2715b5c125ef254ae1120cd074f8ba93fd11671ee6da85b",
+      "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12/outdoor-mecklenburg-vorpommern.woodpack",
+      "thumbnail_url": "outdoor-mecklenburg-vorpommern.png",
+      "bbox": [
+        10.58807,
+        53.10619,
+        14.42292,
+        54.9837
+      ],
+      "license": "ODbL 1.0 (OpenStreetMap), Copernicus WorldDEM-30 Licence",
+      "attribution": "© OpenMapTiles © OpenStreetMap-Mitwirkende. Höhenlinien: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    }
+  ]
+}
