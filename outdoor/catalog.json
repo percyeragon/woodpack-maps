@@ -15,7 +15,7 @@
       "size_bytes": 406285637,
       "sha256": "9c057d160af818e3179643b7c2c37226c47fcac5e0adf0253b3bd479befd34ad",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-baden-wuerttemberg.woodpack",
-      "thumbnail_url": "outdoor-baden-wuerttemberg.png",
+      "thumbnail_url": "../v2/pictures/outdoor-baden-wuerttemberg.png",
       "bbox": [
         7.50649,
         47.53076,
@@ -36,12 +36,33 @@
       "size_bytes": 632040849,
       "sha256": "d9b1586fdad908f52884e82241146018c981d619a88bbf6f4808a6a923e30784",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-bayern.woodpack",
-      "thumbnail_url": "outdoor-bayern.png",
+      "thumbnail_url": "../v2/pictures/outdoor-bayern.png",
       "bbox": [
         8.97519,
         47.26543,
         13.84947,
         50.56623
+      ],
+      "license": "ODbL 1.0 (OpenStreetMap), Copernicus WorldDEM-30 Licence",
+      "attribution": "© OpenMapTiles © OpenStreetMap-Mitwirkende. Höhenlinien: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    },
+    {
+      "id": "outdoor-berlin",
+      "title": "Outdoorkarte Berlin",
+      "description": "Wald, Forst- und Wanderwege, Höhenlinien alle 10 m, Orte, Gewässer, Schutzhütten, Hochsitze, Parkplätze, Trinkwasser und Rettungspunkte. Auch als Hintergrund in anderen Karten nutzbar.",
+      "region": "Berlin",
+      "type": "basemap",
+      "version": "2026.12.14",
+      "date": "2026-12-14",
+      "size_bytes": 28670327,
+      "sha256": "b1ec51c0ae2b36e0ce80098c4231b3bba67b46452e24405b32686387b3910c77",
+      "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.2/outdoor-berlin-2026.12.14.woodpack",
+      "thumbnail_url": "../v2/pictures/outdoor-berlin.png",
+      "bbox": [
+        13.08283,
+        52.33446,
+        13.76225,
+        52.6783
       ],
       "license": "ODbL 1.0 (OpenStreetMap), Copernicus WorldDEM-30 Licence",
       "attribution": "© OpenMapTiles © OpenStreetMap-Mitwirkende. Höhenlinien: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
@@ -57,12 +78,33 @@
       "size_bytes": 198105317,
       "sha256": "e343e050118de5569cbd8e67311014cffae70933433845217572c9ac3709745f",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-brandenburg.woodpack",
-      "thumbnail_url": "outdoor-brandenburg.png",
+      "thumbnail_url": "../v2/pictures/outdoor-brandenburg.png",
       "bbox": [
         11.26064,
         51.35613,
         14.77495,
         53.56295
+      ],
+      "license": "ODbL 1.0 (OpenStreetMap), Copernicus WorldDEM-30 Licence",
+      "attribution": "© OpenMapTiles © OpenStreetMap-Mitwirkende. Höhenlinien: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    },
+    {
+      "id": "outdoor-bremen",
+      "title": "Outdoorkarte Bremen",
+      "description": "Wald, Forst- und Wanderwege, Höhenlinien alle 10 m, Orte, Gewässer, Schutzhütten, Hochsitze, Parkplätze, Trinkwasser und Rettungspunkte. Auch als Hintergrund in anderen Karten nutzbar.",
+      "region": "Bremen",
+      "type": "basemap",
+      "version": "2026.12.14",
+      "date": "2026-12-14",
+      "size_bytes": 9528529,
+      "sha256": "305029f69e3293c7e286e153991c7643d807aea6b4d161a46b723b1be7aefe78",
+      "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.2/outdoor-bremen-2026.12.14.woodpack",
+      "thumbnail_url": "../v2/pictures/outdoor-bremen.png",
+      "bbox": [
+        8.48096,
+        53.01034,
+        8.99127,
+        53.61063
       ],
       "license": "ODbL 1.0 (OpenStreetMap), Copernicus WorldDEM-30 Licence",
       "attribution": "© OpenMapTiles © OpenStreetMap-Mitwirkende. Höhenlinien: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
@@ -78,7 +120,7 @@
       "size_bytes": 19168735,
       "sha256": "00ea3b0073fcf476fdd4366e50ddffcdad145c075e1dc1041e4a4121df99f98f",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-hamburg.woodpack",
-      "thumbnail_url": "outdoor-hamburg.png",
+      "thumbnail_url": "../v2/pictures/outdoor-hamburg.png",
       "bbox": [
         7.96783,
         53.39183,
@@ -99,7 +141,7 @@
       "size_bytes": 222400137,
       "sha256": "2ea5d8f63ec4f8cac891c6c9a7baca7e43d383ce13b5383bd71dbf22d674d402",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-hessen.woodpack",
-      "thumbnail_url": "outdoor-hessen.png",
+      "thumbnail_url": "../v2/pictures/outdoor-hessen.png",
       "bbox": [
         7.76802,
         49.39321,
@@ -120,7 +162,7 @@
       "size_bytes": 134307515,
       "sha256": "971d7eefad28e0b3e2715b5c125ef254ae1120cd074f8ba93fd11671ee6da85b",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-mecklenburg-vorpommern.woodpack",
-      "thumbnail_url": "outdoor-mecklenburg-vorpommern.png",
+      "thumbnail_url": "../v2/pictures/outdoor-mecklenburg-vorpommern.png",
       "bbox": [
         10.58807,
         53.10619,
@@ -141,7 +183,7 @@
       "size_bytes": 376994178,
       "sha256": "5427022156e8ccdbf3eab306039ebfd7dafb8b2ed555034eb2ffb07d66912eb7",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-niedersachsen.woodpack",
-      "thumbnail_url": "outdoor-niedersachsen.png",
+      "thumbnail_url": "../v2/pictures/outdoor-niedersachsen.png",
       "bbox": [
         6.29534,
         51.29348,
@@ -162,7 +204,7 @@
       "size_bytes": 473128913,
       "sha256": "20124e856a597fa5a02ae8c321e54f6cde5564c6d2a985b995e9a661b397672e",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-nordrhein-westfalen.woodpack",
-      "thumbnail_url": "outdoor-nordrhein-westfalen.png",
+      "thumbnail_url": "../v2/pictures/outdoor-nordrhein-westfalen.png",
       "bbox": [
         5.86442,
         50.32088,
@@ -183,7 +225,7 @@
       "size_bytes": 202025130,
       "sha256": "b66f659c61a390a71d1bbfe5949d895f7d7e5bef520ede3411d1454d43c70c6d",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-rheinland-pfalz.woodpack",
-      "thumbnail_url": "outdoor-rheinland-pfalz.png",
+      "thumbnail_url": "../v2/pictures/outdoor-rheinland-pfalz.png",
       "bbox": [
         6.10913,
         48.96377,
@@ -204,7 +246,7 @@
       "size_bytes": 32410026,
       "sha256": "0387f487f8e185048095702ae394a2d508fcf40a48150c40231006062609b860",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-saarland.woodpack",
-      "thumbnail_url": "outdoor-saarland.png",
+      "thumbnail_url": "../v2/pictures/outdoor-saarland.png",
       "bbox": [
         6.35447,
         49.10807,
@@ -225,7 +267,7 @@
       "size_bytes": 138927970,
       "sha256": "512597a1d899c938a29db18b3f8612c6a0512eeac9f9490033b3c0a6fe00d0b5",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-sachsen-anhalt.woodpack",
-      "thumbnail_url": "outdoor-sachsen-anhalt.png",
+      "thumbnail_url": "../v2/pictures/outdoor-sachsen-anhalt.png",
       "bbox": [
         10.54725,
         50.92887,
@@ -246,7 +288,7 @@
       "size_bytes": 182779755,
       "sha256": "dbf4aac57ee22bfe33b26fabcd2e3b6593457337db806b3b54402438c4d8bc2b",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-sachsen.woodpack",
-      "thumbnail_url": "outdoor-sachsen.png",
+      "thumbnail_url": "../v2/pictures/outdoor-sachsen.png",
       "bbox": [
         11.86685,
         50.16658,
@@ -267,7 +309,7 @@
       "size_bytes": 128812982,
       "sha256": "7fe390638dc629aa7712cf5bf5098d2dcc65fe463ee61796c90a961b45279180",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-schleswig-holstein.woodpack",
-      "thumbnail_url": "outdoor-schleswig-holstein.png",
+      "thumbnail_url": "../v2/pictures/outdoor-schleswig-holstein.png",
       "bbox": [
         7.46458,
         53.3569,
@@ -288,7 +330,7 @@
       "size_bytes": 136425356,
       "sha256": "03a75397da0604c005f5cfe54b2e7ba1644c361b15cbc51e83a8a457b78a79a1",
       "url": "https://github.com/percyeragon/woodpack-maps/releases/download/maps-2026.12.1/outdoor-thueringen.woodpack",
-      "thumbnail_url": "outdoor-thueringen.png",
+      "thumbnail_url": "../v2/pictures/outdoor-thueringen.png",
       "bbox": [
         9.86318,
         50.19971,
